@@ -18,7 +18,7 @@ This allows users to quickly convert any currency to another with up-to-date rat
 ## 🛠️ Tech Stack  
 - **Frontend**: React + Vite  
 - **Styling**: HTML, CSS  
-- **API**: Exchange rate API (e.g., [ExchangeRate API](https://exchangerate.host/) or similar)  
+- **API**: Exchange rate API 
 
 ---
 
@@ -26,5 +26,5 @@ This allows users to quickly convert any currency to another with up-to-date rat
 
 1. **Clone the repo**  
    ```bash
-   git clone https://github.com/your-username/currency-converter.git
+   git clone https:https://github.com/Ritika1588/Currency-Converter.git
    cd currency-converter
