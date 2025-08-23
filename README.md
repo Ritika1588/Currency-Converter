@@ -1,16 +1,30 @@
-<<<<<<< HEAD
-# Currency-Converter
-=======
-# React + Vite
+# 💱 Currency Converter  
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive **Currency Converter** web application built using **React + Vite**, styled with **HTML & CSS**, and powered by **real-time exchange rates via API fetching**.  
 
-Currently, two official plugins are available:
+This allows users to quickly convert any currency to another with up-to-date rates.  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 🚀 Features  
+- 🌍 Convert between **any two currencies** in real-time  
+- 🔄 Swap currencies with one click  
+- ⚡ Built with **React + Vite** for fast performance  
+- 🎨 Clean and responsive UI with **HTML + CSS**  
+- 📡 Live exchange rates fetched from an API  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
->>>>>>> 16c2789 (Currency Converter)
+---
+
+## 🛠️ Tech Stack  
+- **Frontend**: React + Vite  
+- **Styling**: HTML, CSS  
+- **API**: Exchange rate API (e.g., [ExchangeRate API](https://exchangerate.host/) or similar)  
+
+---
+
+## 📂 Project Setup  
+
+1. **Clone the repo**  
+   ```bash
+   git clone https://github.com/your-username/currency-converter.git
+   cd currency-converter
